@@ -1,0 +1,143 @@
+:root {
+  /* LIGHT THEME (default) */
+  /* --t-theme-Color: #C9922A; */
+  --t-theme-Color: #11304c;
+  --t-theme-Text: #fff;
+
+
+  --buy: #0cb170;
+  --sell: #cd222b;
+  /* --buy:#0ECB81;
+  --sell: #F6465D; */
+  --bg-base: #F0F2F8;
+  --bg-card: #FFFFFF;
+  --bg-input: #F6F8FA;
+  --bg-hover: #F3F4F6;
+  --bg-selected: rgba(201, 146, 42, 0.06);
+  --border: #D0D7DE;
+  --text: #1F2328;
+  --text-sec: #57606A;
+  --text-hint: #9EA7B3;
+  --tag-bg: rgba(201, 146, 42, 0.12);
+  --stat-bg: #FFFFFF;
+  --header-bg: #FFFFFF;
+  --sider-bg: #FFFFFF;
+  --table-header: #F6F8FA;
+  --table-row-hover: rgba(201, 146, 42, 0.05);
+  --scroll-thumb: #D0D7DE;
+  --modal-bg: #FFFFFF;
+  --confirm-bg: #FFFFFF;
+  --segment-bg: #F0F2F8;
+  --segment-item: #FFFFFF;
+  --input-bg: #F6F8FA;
+  --black-white: #000;
+  /* --t-font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; */
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04),
+}
+
+/* DARK THEME */
+[data-theme="dark"] {
+  --bg-base: #0D1117;
+  --bg-card: #161B22;
+  --bg-input: #0D1117;
+  --bg-hover: #1C2128;
+  --bg-selected: rgba(201, 146, 42, 0.08);
+  --border: #30363D;
+  --text: #E6EDF3;
+  --text-sec: #8B949E;
+  --text-hint: #484F58;
+  --tag-bg: rgba(201, 146, 42, 0.15);
+  --stat-bg: #161B22;
+  --header-bg: #161B22;
+  --sider-bg: #161B22;
+  --table-header: #0D1117;
+  --table-row-hover: rgba(201, 146, 42, 0.04);
+  --scroll-thumb: #30363D;
+  --modal-bg: #161B22;
+  --confirm-bg: #656769;
+  --segment-bg: #0D1117;
+  --segment-item: #161B22;
+  --input-bg: #0D1117;
+  --black-white: #FFF;
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(255, 255, 255, 0.03);
+
+}
+
+body.light {
+  --scroll-thumb: var(--themeColor);
+  /* your light theme color */
+  --scroll-track: #e7e7e7;
+}
+
+body.dark {
+  --scroll-thumb: #30363D;
+  /* darker thumb */
+  --scroll-track: #0D1117;
+}
+
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--themeColor);
+  /* optional hover highlight */
+}
+
+
+@media (max-width: 576px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
+.t-l {
+  color: var(--sell);
+}
+
+.t-h {
+  color: var(--buy);
+}
+
+.t-e {
+  color: var(--text);
+}
+
+/* body.light .e { color: var(--text);}
+body.dark .e { color: var(--text);} */
+
+.ant-skeleton-paragraph {
+  margin: 4px 0 !important;
+}
+
+.custom-date-picker-dropdown {
+  max-width: 100vw !important;
+  width: 100% !important;
+}
+
+.profile-title {
+  text-wrap-mode: nowrap;
+  margin-right: 10px;
+}
+
+@media (max-width: 576px) {
+  .ant-picker-dropdown {
+    position: fixed !important;
+    left: 10px !important;
+    right: 10px !important;
+    margin: 0 auto !important;
+    max-width: calc(100vw - 20px) !important;
+  }
+}

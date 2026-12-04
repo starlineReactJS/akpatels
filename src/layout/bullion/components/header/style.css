@@ -1,0 +1,499 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  flex-shrink: 0;
+}
+
+
+
+/* Header css start */
+
+nav ul li.nav-item:hover {
+  background: var(--nav-hover-color);
+}
+
+nav ul li.nav-item.active {
+  /* background: var(--nav-active-color); */
+  border-radius: 5px;
+  font-weight: 800 !important;
+
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: rgb(143 111 44);
+  background: #efefef;
+}
+
+nav ul li.nav-item a.nav-link {
+  color: #ffffff;
+  padding: 6px 18px !important;
+  font-weight: 500 !important;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+nav ul li.nav-item {
+  margin: 0 10px;
+}
+
+.navbar-toggler {
+  background: var(--white);
+}
+
+.navbar-toggler-icon i {
+  font-size: 32px;
+}
+
+.navbar-toggler-icon {
+  height: auto;
+}
+
+button.navbar-toggler {
+  padding: 0px 10px;
+}
+
+
+.menu_header {
+  background: #fff6e2;
+  padding: 8px;
+}
+
+.logo_header {
+  padding: 20px;
+}
+
+
+/* Header css End */
+
+
+@media (max-width:991px) {
+  .navbar-brand img {
+    height: 60px;
+  }
+
+  .premium-header-container .anticon svg {
+    display: inline-block;
+    vertical-align: inherit;
+    fill: #11304c;
+    font-size: 28px;
+  }
+
+  .navbar.navbar-expand-lg {
+    background: transparent;
+  }
+ .premium-menu-area {
+   padding: 20px 0px;
+ }
+  .menu-btn {
+    background: linear-gradient(135deg, #8c6a2a 0%, #d3b380 40%, #d3b380 60%, #8c6a2a 100%);
+    border: none;
+    margin: 0 15px 15px 0;
+    border-radius: 3px;
+  }
+
+  .drawer-logo {
+    height: 70px;
+  }
+
+  .ant-drawer-close {
+    position: absolute;
+    right: 16px;
+    left: auto;
+    top: 16px;
+    z-index: 10;
+  }
+
+  .ant-drawer-header {
+    background-color: #fff !important;
+  }
+
+  .ant-drawer-body,
+  .ant-drawer-body ul {
+    background: #fff !important;
+  }
+
+ 
+  .ant-drawer-body ul li.ant-menu-item-selected {
+    background: linear-gradient(135deg, #8c6a2a 0%, #d3b380 40%, #d3b380 60%, #8c6a2a 100%);
+    border: none;
+    border-radius: 0;
+  }
+
+  .ant-drawer-body ul li a {
+    color: #000;
+    font-weight: 500;text-decoration: none;
+  }
+
+  .ant-drawer-body ul li a:hover {
+    color: #d3b380;
+  }
+
+  .product-head,
+  .coin-header {
+    font-size: 12px !important;
+  }
+
+  .coinrate h3 {
+    font-size: 14px;
+  }
+
+  .footer-top {
+    padding: 20px 45px !important;
+  }
+
+  .coinrate h3 .ant-btn {
+    padding: 0 !important;
+    font-size: 14px;
+    width: 50px;
+  }
+
+  .about-wrapper h1 {
+    font-size: 18px !important;
+  }
+}
+
+
+/* ========================================================
+   PREMIUM BULLION HEADER STYLES
+   Theme: Deep Dark & Metallic Gold
+======================================================== */
+
+:root {
+  --gold-primary: #d4af37;
+  --gold-light: #f3e5ab;
+  --bg-dark: #0f0f11;
+  --bg-glass: rgba(15, 15, 17, 0.85);
+  --text-light: #ffffff;
+  --text-muted: #a0a0a0;
+  --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.premium-header-container {
+  width: 100%;
+  /* position: sticky; */
+  top: 0;
+  z-index: 1000;
+  /* box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5); */
+}
+
+/* API and Marquee Wrapper */
+.premium-top-bars {
+  background: #000;
+  border-bottom: 1px solid rgb(13 46 91);
+}
+.premium-logo-area{
+  padding:0px 15px;
+}
+/* Main Navigation Bar */
+.premium-main-header {
+  background: #fff;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 5px solid #11304c;
+  padding: 0px 0 20px;
+}
+
+.premium-nav-wrapper {
+      margin: 0 auto;
+        justify-content: space-around;
+        text-align: center;
+}
+
+/* Logo Area */
+.premium-logo-area img {
+  height: auto;
+}
+
+.booking-no {
+  padding: 5px 0 10px;
+  box-shadow: 0px 0px 15px 1px #a7a7a7;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 15px !important;
+}
+.booking-no h6 {
+  text-align: center;
+  padding: 0px 0px 10px;
+  font-size: 20px;
+  color: #011315;margin-bottom: 0px;
+}
+
+.booking-no p{
+  margin: 0;
+}
+
+
+
+.logo-cover {
+  padding: 10px 0;
+  box-shadow: 0px 0px 15px 1px #a7a7a7;
+  border-radius: 10px;margin-bottom: 14px;
+  background: #ffffff;
+}
+/* Desktop Navigation */
+.premium-desktop-nav {
+    display: flex;
+      align-items: center;
+      gap: 7px;
+      list-style: none;
+      margin: 0;
+      justify-content: center;
+      padding: 10px 0px;
+}
+
+
+.premium-nav-link {
+color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  position: relative;
+  padding: 8px 12px;
+  cursor: pointer;
+  display: flex;
+  background: #11304c;
+  align-items: center;
+  transition: var(--transition-smooth);
+}
+
+.premium-nav-link:hover {
+  color: #11304c !important;
+  background: #e0bd6a;
+}
+
+.premium-account-area {
+float: right;
+  position: absolute;
+  right: 11px;
+  top: 12px;
+}
+
+.premium-account-trigger {
+  cursor: pointer;
+  color: var(--text-light);
+  white-space: nowrap;
+}
+
+.premium-account-avatar {
+  background: #11304c;
+  color: #fff;
+  font-weight: 700;
+}
+
+.premium-account-name {
+  color: #11304c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+button.premium-nav-link {
+  background: #11304c;
+  border: 0;
+}
+
+.premium-dropdown-icon {
+  font-size: 11px;
+  margin-left: 6px;
+  color: var(--gold-primary);
+  transition: var(--transition-smooth);
+}
+
+/* Premium Hover Underline Effect */
+/* .premium-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--text-light);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s cubic-bezier(0.86, 0, 0.07, 1);
+} */
+
+.premium-nav-link:hover {
+  color: var(--text-light);
+}
+
+.premium-nav-link:hover::after,
+.premium-nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.premium-nav-link.active {
+  color: var(--text-light);
+}
+
+/* Dropdown Submenu Hover rotation */
+.premium-nav-item:hover .premium-dropdown-icon {
+  transform: rotate(180deg);
+}
+
+/* ========================================================
+   ANT DESIGN OVERRIDES (DROPDOWN & DRAWER)
+======================================================== */
+/* ================================
+   PREMIUM WHITE MOBILE DRAWER
+================================ */
+
+.premium-mobile-drawer .ant-drawer-content {
+  background: #ffffff !important;
+}
+
+.premium-mobile-drawer .ant-drawer-header {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e8edf3 !important;
+  padding: 18px 20px !important;
+}
+
+.premium-mobile-drawer .ant-drawer-header-title {
+  flex-direction: row-reverse;
+}
+
+.premium-mobile-drawer .ant-drawer-title {
+  display: flex;
+  align-items: center;
+}
+
+.premium-mobile-drawer .ant-drawer-close {
+  color: #0d2e5b !important;
+  transition: 0.3s ease;
+}
+
+.premium-mobile-drawer .ant-drawer-close:hover {
+  color: #d4af37 !important;
+  transform: rotate(90deg);
+}
+
+.premium-mobile-drawer .ant-drawer-body {
+  padding: 0 !important;
+  background: #ffffff !important;
+}
+
+/* Logo */
+
+.premium-drawer-logo {
+  max-height: 70px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* ================================
+   MENU
+================================ */
+
+.premium-mobile-menu.ant-menu {
+  background: #ffffff !important;
+  border-inline-end: none !important;
+  padding: 15px 12px !important;
+  color: #0d2e5b !important;
+}
+
+.premium-mobile-menu .ant-menu-item,
+.premium-mobile-menu .ant-menu-submenu-title {
+  color: #0d2e5b !important;
+  height: 48px !important;
+  line-height: 48px !important;
+  border-radius: 8px !important;
+  margin: 5px 0 !important;
+  width: 100% !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+}
+
+/* Hover */
+
+.premium-mobile-menu .ant-menu-item:hover,
+.premium-mobile-menu .ant-menu-submenu-title:hover {
+  background: #f0f4fa !important;
+  color: #ac8730 !important;
+}
+
+/* Selected */
+
+.premium-mobile-menu .ant-menu-item-selected {
+  background: #edf2f9 !important;
+  color: #0d2e5b !important;
+  font-weight: 600 !important;
+}
+
+.premium-mobile-menu .ant-menu-item-selected::after {
+  border-inline-end: 3px solid #d4af37 !important;
+}
+
+/* Icons */
+
+.premium-mobile-menu .ant-menu-item .ant-menu-item-icon,
+.premium-mobile-menu .ant-menu-submenu-title .ant-menu-item-icon {
+  color: #ac8730 !important;
+  font-size: 17px !important;
+}
+
+/* Submenu */
+
+.premium-mobile-menu .ant-menu-sub {
+  background: #f7f9fc !important;
+  border-radius: 8px !important;
+  padding: 5px 8px !important;
+}
+
+.premium-mobile-menu .ant-menu-sub .ant-menu-item {
+  padding-left: 42px !important;
+  font-size: 13px !important;
+  height: 42px !important;
+  line-height: 42px !important;
+}
+
+/* Submenu Arrow */
+
+.premium-mobile-menu .ant-menu-submenu-arrow {
+  color: #ac8730 !important;
+}
+
+/* Open Submenu */
+
+.premium-mobile-menu .ant-menu-submenu-open>.ant-menu-submenu-title {
+  color: #ac8730 !important;
+  background: #f7f9fc !important;
+}
+
+/* Scrollbar */
+
+.premium-mobile-drawer .ant-drawer-body::-webkit-scrollbar {
+  width: 4px;
+}
+
+.premium-mobile-drawer .ant-drawer-body::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+  .premium-mobile-drawer {
+    width: 82% !important;
+    max-width: 320px !important;
+  }
+
+  .premium-drawer-logo {
+    width: 120px;
+  }
+}

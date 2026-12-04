@@ -1,0 +1,58 @@
+.loader-page {
+  position: fixed;
+  inset: 0;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+.loader-center {
+  text-align: center;
+}
+
+.loader-logo {
+  width: 90px;
+  margin-bottom: 18px;
+  animation: logoPulse 1.4s ease-in-out infinite;
+}
+
+
+
+.loader-text {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #666;
+  letter-spacing: 0.4px;
+}
+.page-spinner {background: #ffffffbf;}
+@keyframes logoPulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+}
+
+@keyframes barMove {
+  0% {
+    transform: translateX(-40px);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(40px);
+    opacity: 0.3;
+  }
+}

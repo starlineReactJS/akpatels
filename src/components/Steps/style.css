@@ -1,0 +1,5 @@
+:where(.css-dev-only-do-not-override-1t2537o).ant-steps:not(.ant-steps-dot) .ant-steps-item:not(.ant-steps-item-custom) .ant-steps-item-icon {
+    background: #e7e7e7;
+    border-color: var(--ant-cmp-steps-item-icon-border-color);
+    color: var(--ant-cmp-steps-item-icon-text-color);
+}

@@ -1,0 +1,67 @@
+.symbol-row {
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: all 0.15s;
+  border-bottom: 1px solid var(--border);
+}
+
+.symbol-row.selected {
+  border-left: 3px solid var(--t-themeColor);
+  background: transparent;
+}
+
+.symbol-row .row-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.symbol-row .col-left {
+  width: 40%;
+}
+
+.symbol-row .col-mid,
+.symbol-row .col-right {
+  width: 30%;
+  text-align: center;
+}
+
+.up-down-icon {
+  width: 8%;
+  padding-right: 6px;
+}
+
+.symbol-row .symbol-name {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: var(--t-font-family);
+  color: #11304c;
+  display: block;
+}
+
+.symbol-row .time {
+  font-size: 10px;
+  color: var(--text-sec);
+}
+
+.symbol-row .price {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: var(--t-font-family);
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.symbol-row .hl-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--black-white);
+  font-family: var(--t-font-family);
+}
+
+.symbol-row .row-bottom {
+  display: flex;
+  gap: 10px;
+  margin-top: 3px;
+}

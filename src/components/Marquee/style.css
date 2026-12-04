@@ -1,0 +1,11 @@
+.mrq-cover {
+    background: #11304c;
+}
+
+.mrq-cover marquee {
+    font-size: 17px;
+        display: flex;
+        align-items: center;
+        color: #e0bd6a;
+        padding: 12px 10px 10px;
+}

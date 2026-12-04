@@ -1,0 +1,15 @@
+.trade-price {
+    font-size: 20px;
+    font-weight: 700;
+    white-space: normal;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+.trade-price.p-buy {
+    color: var(--buy);
+}
+
+.trade-price.p-sell {
+    color: var(--sell);
+}

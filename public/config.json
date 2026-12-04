@@ -1,0 +1,13 @@
+{
+  "baseUrl": "https://t8.starlinedashboard.in",
+  "apiPort": "",
+  "bullionEndPoint": "/api/bullion/",
+  "terminalEndPoint": "/api/terminal/",
+  "signalRPort": ":1001",
+  "prjName": "akpatels",
+  "androidUrl": "https://play.google.com/store/apps/details?id=com.akpatelbullion",
+  "iosUrl": "https://apps.apple.com/us/app/a-k-patel/id1458478000?ls=1",
+  "clientId": "",
+  "hasTerminal": true,
+  "economicCalendar": "https://www.tradays.com/en/economic-calendar/widget?mode=2&fw=html"
+}

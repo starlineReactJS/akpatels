@@ -1,0 +1,60 @@
+/* start header css */
+/* NOTe ^ do nto remove this code  */
+.swipe-zone {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 20px; /* swipe detection area */
+  height: 100vh;
+  z-index: 999;
+}
+/* NOTe ^ do nto remove this code  */
+/* end header css */
+
+
+
+/* liverate css */
+.source-tab-cover {
+    display: flex;
+    justify-content: center;
+    width: 20%;
+    margin: 0 auto;
+    border: 2px solid #000;
+    border-radius: 10px;
+      margin-bottom: 25px;
+    background: #eaf3ff96;
+    margin-top: 25px;
+}
+.source-tab-cover button {
+margin: 0px;
+width: 50%;
+background: transparent;
+border: 0px;
+}
+.source-tab {margin-right: 10px;}
+/* liverate css */
+
+/* antd image sekeleton css */
+.ant-skeleton.ant-skeleton-element{width: 100%;}
+/* antd image sekeleton css */
+
+.ant-modal .ant-modal-close:focus-visible{outline: none;}
+
+
+
+
+@media (max-width: 767px) {
+
+.source-tab-cover {
+    width: 90%;
+}
+
+}
+
+@media (max-width: 575px) {
+
+.source-tab-cover {
+    width: 90%;
+}
+
+}

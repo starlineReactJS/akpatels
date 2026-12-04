@@ -122,6 +122,17 @@ dist
 # Firebase cache directory
 .firebase/
 
+
+node_modules
+dist
+dist-ssr
+*.localz
+build
+package-lock.json
+
+.zip
+.rar
+
 # TernJS port file
 .tern-port
 

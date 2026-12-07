@@ -212,7 +212,7 @@ const Register = forwardRef((props, ref) => {
                                 </Form.Item>
                             </div>
 
-                            <div className="col-md-6" style={{paddingBottom: mdDevice && "65px"}}>
+                            <div className="col-md-6">
                                 <Form.Item
                                     label="GST Number"
                                     name="gst"
@@ -246,21 +246,12 @@ const Register = forwardRef((props, ref) => {
                             </div>
                         </div>
 
-                        <div className="col-md-12" style={{
-                        borderRadius: "4px",
-                        position: mdDevice && "fixed",
-                        bottom: mdDevice && "0",
-                        left: mdDevice && "50%",
-                        transform: mdDevice && "translateX(-50%)",
-                        width: mdDevice && "95.5%",
-                        background: mdDevice&&  "#fff"
-                        }}>
+                        
                         <Form.Item >
                             
                             <Button type="primary" htmlType='submit' size="large" block loading={isLoading.register} style={{borderRadius: "4px"}}
                             className="mt-3 ">{HAS_REGISTER_WITH_OTP ? "Send OTP" : "Create Account"}</Button>
                         </Form.Item>
-                        </div>
                     </Form>
                     <div className="register-link">
                         <span

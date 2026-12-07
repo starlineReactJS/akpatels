@@ -1178,7 +1178,7 @@ const Orders = () => {
    */
   const tabItems = [
     CommpnTab({ tabKey: executeTypes, tab: "Executed", tabIcon: <CheckCircleOutlined size={18} />, isExport: true, columns: dragExecuteColumns, component: executeComponents, filterOption: executedFilterOptions }),
-    CommpnTab({ tabKey: pendingTypes, tab: "Pending", tabIcon: <ClockCircleOutlined size={18} />, isExport: true, columns: dragPendingColumns, component: pendingComponents, filterOption: executedFilterOptions }),
+    // CommpnTab({ tabKey: pendingTypes, tab: "Pending", tabIcon: <ClockCircleOutlined size={18} />, isExport: true, columns: dragPendingColumns, component: pendingComponents, filterOption: executedFilterOptions }),
 
     ...(HAS_FIX ?
       [CommpnTab({ tabKey: fixTypes, tab: "Fix", tabIcon: <PushpinOutlined size={18} />, isSearch: false, isExport: true, columns: dragFixColumns, component: fixComponents, filterOption: fixFilterOptions })]

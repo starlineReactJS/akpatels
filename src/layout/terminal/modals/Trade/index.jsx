@@ -12,7 +12,7 @@ import { convertToObject } from '../../../../utils/helper';
 import { FormatCurrencyINR } from '../../../../components/ReUseComponent';
 import { useHref, useNavigate } from 'react-router-dom';
 import { post } from '../../../../services/api';
-import { API_ENDPOINT,ROUTE_PATH } from '../../../../Config';
+import { API_ENDPOINT, ROUTE_PATH } from '../../../../Config';
 import { setTradeModal } from '../../../../store/slices/terminal';
 import { useDispatch, useSelector } from 'react-redux';
 import { motion } from "framer-motion";
@@ -167,7 +167,10 @@ const TradeModal = () => {
         </div>
 
         <div style={{ padding: "20px 20px 0", background: T.modalBg }}>
-          <Segmented block value={orderType} onChange={setOrderType} options={["Market", "Limit"]} style={{ marginBottom: 18 }} />
+          <Segmented block value={orderType} onChange={setOrderType}
+            // options={["Market", "Limit"]}
+            options={["Market"]}
+            style={{ marginBottom: 18 }} />
 
           <Form form={form} layout="vertical" requiredMark={false}>
             <Row gutter={12}>

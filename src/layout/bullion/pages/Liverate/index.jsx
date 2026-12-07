@@ -197,13 +197,13 @@ const Liverate = () => {
                       <h3 className={`${bidClass}`}>{bid}</h3>
                     </div>
 
-                    <div className={`rate-range ${showLow}`}> {bp} </div>
+                    <div className={`rate-range ${showHigh }`}> {bp} </div>
                   </td>
                   <td className={`w-2 ${hideSellHighTitle}`}>
                     <div className={`productrate ${showSell}`}>
                       <h3 className={`${askClass}`}>{ask}</h3>
                     </div>
-                    <div className={`rate-range ${showHigh}`}> {sp}</div>
+                    <div className={`rate-range ${showLow}`}> {sp}</div>
                   </td>
                 </tr>
               </tbody>

@@ -62,7 +62,7 @@ const Liverate = () => {
     return (metalType) => {
       if (!mainProduct?.length) return [];
       return mainProduct?.filter((item) => {
-        if (HAS_TERMINAL && !item.iv) return false;
+        if (HAS_TERMINAL && (!token && !item.iv)) return false;
         if (HAS_GOLD_SILVER_TAB && item.src !== metalType) return false;
         if (FEATURES.HAS_CITY && selectedCity && item.ctid !== selectedCity)
           return false;
